@@ -1,0 +1,19 @@
+[
+  [
+    "old",
+    [
+      "draft",
+      "vote"
+    ],
+    0.6
+  ],
+  [
+    "new",
+    [
+      "draft",
+      "check",
+      "vote"
+    ],
+    null
+  ]
+]

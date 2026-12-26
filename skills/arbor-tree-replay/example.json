@@ -1,0 +1,30 @@
+[
+  [
+    "r",
+    null,
+    "v0",
+    "root",
+    "goal"
+  ],
+  [
+    "h",
+    "r",
+    "v1",
+    "support",
+    "observed"
+  ],
+  [
+    "j",
+    "h",
+    "v1",
+    "pending",
+    "check"
+  ],
+  [
+    "e",
+    "r",
+    "v0",
+    "error",
+    "timeout"
+  ]
+]
